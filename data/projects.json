@@ -1,0 +1,199 @@
+{
+  "projects": [
+    {
+      "id": "residential-development-southwark",
+      "title": "20-Unit Residential Development - Southwark",
+      "type": "Part O",
+      "buildingType": "residential",
+      "serviceType": "part-o",
+      "category": ["residential", "part-o"],
+      "location": "Southwark, London",
+      "date": "2024-09",
+      "thumbnail": "/images/projects/project-001-thumb.jpg",
+      "featured": true,
+      "shortDescription": "Complete Part O compliance assessment for a 20-unit new-build residential development in South London.",
+      "challenge": "Developer needed fast-track Part O compliance for planning approval with a tight 3-week deadline. The building featured large south-facing glazing which presented significant overheating risk.",
+      "solution": "We conducted comprehensive dynamic thermal simulation using IESVE software, modeling the entire building with detailed solar gain analysis. We optimized the ventilation strategy and recommended solar shading solutions to mitigate overheating while maintaining natural light levels.",
+      "results": "Achieved full Part O compliance within 2 weeks, allowing the developer to proceed with planning approval on schedule. Our recommendations resulted in minimal additional costs while ensuring excellent thermal comfort for future residents.",
+      "images": [
+        "/images/projects/project-001-1.jpg",
+        "/images/projects/project-001-2.jpg",
+        "/images/projects/project-001-3.jpg"
+      ],
+      "stats": {
+        "units": 20,
+        "area": "1,500m²",
+        "timeline": "2 weeks"
+      }
+    },
+    {
+      "id": "apartment-block-camden",
+      "title": "Mixed-Use Development - Camden",
+      "type": "Both",
+      "buildingType": "residential",
+      "serviceType": "part-o",
+      "category": ["residential", "part-o", "tm59"],
+      "location": "Camden, London",
+      "date": "2024-08",
+      "thumbnail": "/images/projects/project-002-thumb.jpg",
+      "featured": true,
+      "shortDescription": "Part O and TM59 assessment for a 35-unit mixed-use development with commercial ground floor.",
+      "challenge": "Complex mixed-use building with commercial spaces creating additional heat gains affecting residential units above. Limited opportunities for cross-ventilation in some apartment layouts.",
+      "solution": "Detailed TM59 analysis was conducted for all residential units with particular attention to apartments above the commercial spaces. We modeled internal heat gains from the commercial units and designed a comprehensive natural ventilation strategy incorporating stack effect ventilation.",
+      "results": "All residential units achieved TM59 compliance. Our strategic approach to ventilation design eliminated the need for mechanical cooling, saving the developer approximately £45,000 in installation costs and reducing ongoing energy bills for residents.",
+      "images": [
+        "/images/projects/project-002-1.jpg",
+        "/images/projects/project-002-2.jpg"
+      ],
+      "stats": {
+        "units": 35,
+        "area": "2,800m²",
+        "timeline": "3 weeks"
+      }
+    },
+    {
+      "id": "terraced-houses-islington",
+      "title": "New Build Terraced Houses - Islington",
+      "type": "Part O",
+      "buildingType": "residential",
+      "serviceType": "part-o",
+      "category": ["residential", "part-o"],
+      "location": "Islington, London",
+      "date": "2024-07",
+      "thumbnail": "/images/projects/project-003-thumb.jpg",
+      "featured": false,
+      "shortDescription": "Part O compliance for six new-build terraced houses with modern, energy-efficient design.",
+      "challenge": "Highly insulated building fabric with large glazing areas created risk of overheating despite excellent energy performance. The terraced configuration limited ventilation options for middle units.",
+      "solution": "We modeled different ventilation strategies for end and middle terraced units, optimizing window sizes and positions to maximize cross-ventilation. Recommended external blinds for west-facing glazing and adjustable trickle ventilation.",
+      "results": "Achieved Part O compliance for all six units. The middle terraced houses required only minor adjustments to window positioning to achieve adequate ventilation. Building Control approved all documentation without queries.",
+      "images": [
+        "/images/projects/project-003-1.jpg"
+      ],
+      "stats": {
+        "units": 6,
+        "area": "720m²",
+        "timeline": "10 days"
+      }
+    },
+    {
+      "id": "conversion-westminster",
+      "title": "Office to Residential Conversion - Westminster",
+      "type": "Part O",
+      "buildingType": "residential",
+      "serviceType": "part-o",
+      "category": ["residential", "tm59"],
+      "location": "Westminster, London",
+      "date": "2024-06",
+      "thumbnail": "/images/projects/project-004-thumb.jpg",
+      "featured": true,
+      "shortDescription": "TM59 overheating assessment for conversion of 1960s office building into 28 apartments.",
+      "challenge": "Existing building with deep floor plates and limited window area. Central apartments had restricted access to external walls, making natural ventilation challenging. Listed building constraints limited external modifications.",
+      "solution": "Comprehensive TM59 analysis revealed that perimeter apartments could achieve compliance with enhanced natural ventilation, while central units required mechanical ventilation with heat recovery. We designed a hybrid strategy that minimized costs while ensuring compliance.",
+      "results": "Successfully demonstrated TM59 compliance for the conversion. Our pragmatic approach balanced heritage constraints with thermal performance requirements, enabling the developer to proceed with confidence. Planning approved with our thermal strategy as a condition.",
+      "images": [
+        "/images/projects/project-004-1.jpg",
+        "/images/projects/project-004-2.jpg"
+      ],
+      "stats": {
+        "units": 28,
+        "area": "2,100m²",
+        "timeline": "2.5 weeks"
+      }
+    },
+    {
+      "id": "student-accommodation-tower",
+      "title": "Student Accommodation Tower - Stratford",
+      "type": "Both",
+      "buildingType": "residential",
+      "serviceType": "part-o",
+      "category": ["residential", "part-o", "tm59"],
+      "location": "Stratford, London",
+      "date": "2024-05",
+      "thumbnail": "/images/projects/project-005-thumb.jpg",
+      "featured": false,
+      "shortDescription": "Full thermal compliance package for 12-storey student accommodation building with 120 studio units.",
+      "challenge": "High-rise building with significant solar exposure on all facades. Small studio units with high occupancy density and internal heat gains from appliances. Client required fast-track assessment due to funding deadlines.",
+      "solution": "Accelerated assessment program with detailed modeling of solar gains, stack effect ventilation, and internal heat loads typical of student accommodation. We optimized window sizing for each facade orientation and designed an automated ventilation control strategy.",
+      "results": "Completed comprehensive Part O and TM59 assessment in just 2 weeks. All 120 studios achieved compliance through optimized natural ventilation strategy, avoiding expensive mechanical cooling systems. Estimated saving: £180,000.",
+      "images": [
+        "/images/projects/project-005-1.jpg"
+      ],
+      "stats": {
+        "units": 120,
+        "area": "4,200m²",
+        "timeline": "2 weeks"
+      }
+    },
+    {
+      "id": "office-building-leeds",
+      "title": "Grade A Office Building - Leeds City Centre",
+      "type": "TM52",
+      "buildingType": "commercial",
+      "serviceType": "tm52",
+      "category": ["commercial", "tm52"],
+      "location": "Leeds",
+      "date": "2024-10",
+      "thumbnail": "/images/projects/project-006-thumb.jpg",
+      "featured": true,
+      "shortDescription": "TM52 overheating assessment for new 6-storey commercial office development targeting BREEAM Excellent.",
+      "challenge": "Developer required TM52 assessment to achieve BREEAM Excellent rating. The building featured extensive glazing on all facades to maximize natural light, creating significant solar gain challenges. Client needed to demonstrate excellent thermal comfort without relying on mechanical cooling.",
+      "solution": "We conducted comprehensive TM52 thermal comfort modeling using IESVE for all office zones across different orientations. Analyzed adaptive thermal comfort criteria for naturally ventilated spaces. Optimized external solar shading design and automated ventilation controls to maintain comfort during peak summer conditions.",
+      "results": "Successfully demonstrated TM52 compliance for all office zones, contributing to BREEAM Excellent certification. Our optimized shading strategy reduced cooling loads by 35% compared to initial design, while maintaining excellent daylighting. Client avoided costly mechanical cooling system installation.",
+      "images": [
+        "/images/projects/project-006-1.jpg",
+        "/images/projects/project-006-2.jpg"
+      ],
+      "stats": {
+        "area": "3,500m²",
+        "timeline": "2.5 weeks"
+      }
+    },
+    {
+      "id": "primary-school-manchester",
+      "title": "Primary School Extension - Manchester",
+      "type": "TM52",
+      "buildingType": "commercial",
+      "serviceType": "tm52",
+      "category": ["commercial", "tm52"],
+      "location": "Manchester",
+      "date": "2024-09",
+      "thumbnail": "/images/projects/project-007-thumb.jpg",
+      "featured": true,
+      "shortDescription": "TM52 overheating analysis for new school extension with south-facing classrooms.",
+      "challenge": "Local authority planning condition required TM52 assessment to ensure thermal comfort in new classrooms. South-facing orientation and large windows for daylighting created overheating risk. School needed natural ventilation solution to minimize running costs and provide healthy learning environment.",
+      "solution": "Detailed TM52 analysis of all teaching spaces using IESVE dynamic simulation. Modeled high occupancy densities typical of primary schools and internal heat gains from equipment. Designed enhanced natural ventilation strategy with night purge cooling and solar control glazing for south facade.",
+      "results": "All classrooms achieved TM52 compliance with natural ventilation strategy, meeting planning requirements. Our design recommendations reduced peak summer temperatures by 3-4°C. Planning approved without further thermal comfort conditions. School benefits from comfortable, naturally ventilated learning spaces.",
+      "images": [
+        "/images/projects/project-007-1.jpg"
+      ],
+      "stats": {
+        "area": "850m²",
+        "timeline": "2 weeks"
+      }
+    },
+    {
+      "id": "retail-development-birmingham",
+      "title": "Mixed-Use Retail & Office - Birmingham",
+      "type": "TM52",
+      "buildingType": "commercial",
+      "serviceType": "tm52",
+      "category": ["commercial", "tm52"],
+      "location": "Birmingham",
+      "date": "2024-07",
+      "thumbnail": "/images/projects/project-008-thumb.jpg",
+      "featured": false,
+      "shortDescription": "TM52 assessment for mixed commercial development with retail ground floor and offices above.",
+      "challenge": "Complex building with different usage patterns - retail spaces with high footfall and internal gains, plus office spaces above. Each use required different TM52 assessment approach. Developer needed evidence for planning condition and BREEAM Very Good rating.",
+      "solution": "Separate TM52 assessments for retail and office zones using appropriate occupancy profiles and comfort criteria. Modeled high internal gains from retail lighting and equipment. Designed hybrid ventilation strategy: natural ventilation for offices, mechanical for retail spaces.",
+      "results": "Achieved TM52 compliance for all zones, satisfying planning condition and contributing to BREEAM Very Good. Office spaces passed with natural ventilation, retail required mechanical cooling as expected. Our analysis informed efficient HVAC system design, optimizing capital and operational costs.",
+      "images": [
+        "/images/projects/project-008-1.jpg",
+        "/images/projects/project-008-2.jpg"
+      ],
+      "stats": {
+        "area": "2,400m²",
+        "timeline": "3 weeks"
+      }
+    }
+  ]
+}
